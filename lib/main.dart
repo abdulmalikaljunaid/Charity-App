@@ -3,6 +3,7 @@ import 'package:go_router/go_router.dart';
 import 'package:google_fonts/google_fonts.dart';
 import 'package:flutter_localizations/flutter_localizations.dart';
 
+//Hello Mr.Mohammed the Ai did help me some 
 void main() => runApp(const CharityApp());
 
 class CharityApp extends StatelessWidget {
@@ -40,7 +41,7 @@ class CharityApp extends StatelessWidget {
       darkTheme: baseDark,
       themeMode: ThemeMode.system,
 
-      // ✅ التعريب + اتجاه النص
+      
       localizationsDelegates: const [
         GlobalMaterialLocalizations.delegate,
         GlobalWidgetsLocalizations.delegate,
@@ -77,7 +78,6 @@ class CountryItem {
   const CountryItem(this.name, this.flagUrl);
 }
 
-/// حملات (موسّعة)
 final campaigns = <CampaignItem>[
   CampaignItem(
     id: 'gaza',
